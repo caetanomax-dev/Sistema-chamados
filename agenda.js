@@ -1,7 +1,7 @@
 /* =====================================================================
    AGENDA - Etapa 1 (alertas na tela + notificacao do navegador)
    Carregar no index.html DEPOIS do script principal:
-   <script src="agenda.js?v=1"></script>
+   <script src="agenda.js?v=2"></script>
    Usa as variaveis globais do sistema: sb (Supabase) e app.
 ===================================================================== */
 (function () {
